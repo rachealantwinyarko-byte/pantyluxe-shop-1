@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop All Products | PANTYLUXE</title>
+<meta name="description" content="Browse the full Pantyluxe collection of underwear for men and women.">
+<link rel="icon" href="images/pantyluxe-logo.jpeg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container nav">
+<a href="index.html" class="logo"><img src="images/pantyluxe-logo.jpeg" alt="PANTYLUXE logo"></a>
+<div class="search-box"><input type="search" id="header-search" placeholder="Search products..." aria-label="Search products"></div>
+<button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="men.html">Men's Collection</a>
+<a href="women.html">Women's Collection</a>
+<a href="shop.html" aria-current="page">Shop</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="cart-btn" data-cart-open aria-label="Open shopping cart">Cart <span class="badge" data-cart-count>0</span></button>
+</div>
+</header>
+<main>
+<section class="page-head">
+<div class="container">
+<p class="eyebrow">Explore Pantyluxe</p>
+<h1>Shop All Products</h1>
+<p>Find your everyday comfort with our quality and affordable underwear collections for men and women.</p>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="toolbar">
+<div class="chips" id="filters"></div>
+<div class="toolbar-right">
+<input type="search" id="search" placeholder="Search products..." aria-label="Search products">
+<select id="sort" aria-label="Sort products">
+<option value="featured">Featured</option>
+<option value="price-asc">Price: low to high</option>
+<option value="price-desc">Price: high to low</option>
+<option value="name">Name A-Z</option>
+</select>
+</div>
+</div>
+<p class="result-count" id="result-count"></p>
+<div class="grid" id="product-grid"></div>
+</div>
+</section>
+<section class="section" id="checkout">
+<div class="container checkout-section">
+<p class="eyebrow">Ready to order?</p>
+<h2>Complete Your Order</h2>
+<p>Add products to your cart, then fill in your details to place your PANTYLUXE order.</p>
+<form id="checkout-form">
+<label for="customer-name">Full Name</label>
+<input type="text" id="customer-name" placeholder="Enter your full name" required>
+<label for="customer-phone">Phone Number</label>
+<input type="tel" id="customer-phone" placeholder="e.g. 0241234567" required>
+<label for="customer-email">Email Address</label>
+<input type="email" id="customer-email" placeholder="Enter your email" required>
+<label for="customer-address">Delivery Address</label>
+<textarea id="customer-address" placeholder="Enter your delivery location" required></textarea>
+<label for="order-items">Your Order</label>
+<textarea id="order-items" placeholder="Your cart items appear here, or list your products and quantities" required></textarea>
+<label for="payment-method">Choose Payment Method</label>
+<select id="payment-method" required>
+<option value="">Select payment method</option>
+<option value="whatsapp">Order through WhatsApp and pay by MoMo</option>
+<option value="online">Pay Online with Paystack</option>
+</select>
+<button type="submit">Continue to Payment</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div class="footer-brand">
+<h2>PANTYLUXE</h2>
+<p>Your Comfort Is Our Priority.</p>
+<p>Everyday essentials for everyone.</p>
+</div>
+<div class="footer-links">
+<h3>Quick Links</h3>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="shop.html">Shop</a>
+<a href="contact.html">Contact</a>
+</div>
+<div class="footer-links">
+<h3>Collections</h3>
+<a href="men.html">Men's Collection</a>
+<a href="women.html">Women's Collection</a>
+<a href="shop.html">All Products</a>
+</div>
+<div class="footer-links">
+<h3>Get in Touch</h3>
+<a href="contact.html">Contact Us</a>
+<a href="https://wa.me/233209402028" target="_blank" rel="noopener">WhatsApp</a>
+<a href="mailto:rakkiebrooks@gmail.com">rakkiebrooks@gmail.com</a>
+</div>
+</div>
+<div class="footer-bottom">
+<p>&copy; <span id="year"></span> PANTYLUXE. All Rights Reserved.</p>
+<p>Your Comfort Is Our Priority.</p>
+</div>
+</footer>
+<!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close cart">&#10005;</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total</span><strong id="cart-total">GH&#8373;0.00</strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/forms.js"></script>
+</body>
+</html>
